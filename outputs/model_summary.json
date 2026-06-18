@@ -1,0 +1,32 @@
+{
+  "model": "XGBoost (tuned)",
+  "features": [
+    "HighBP",
+    "GenHlth",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Age",
+    "AnyHealthcare",
+    "DiffWalk",
+    "PhysActivity",
+    "HeartDiseaseorAttack",
+    "Sex",
+    "Income"
+  ],
+  "n_features": 12,
+  "train_size": 183824,
+  "test_size": 45957,
+  "roc_auc": 0.8176,
+  "diabetic_recall": 0.79,
+  "diabetic_precision": 0.32,
+  "diabetic_f1": 0.45,
+  "params": {
+    "subsample": 0.7,
+    "n_estimators": 500,
+    "min_child_weight": 1,
+    "max_depth": 6,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.7
+  }
+}

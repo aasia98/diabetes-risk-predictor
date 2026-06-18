@@ -1,0 +1,13 @@
+feature,mean_abs_shap
+GenHlth,0.5323355
+HighBP,0.44131243
+Age,0.3819012
+BMI,0.36172715
+HighChol,0.2669587
+Sex,0.11118749
+Income,0.102066904
+CholCheck,0.06399791
+DiffWalk,0.06290128
+HeartDiseaseorAttack,0.062427912
+PhysActivity,0.008097495
+AnyHealthcare,0.008018218
